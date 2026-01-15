@@ -1,0 +1,95 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  height: 100vh;
+  background: linear-gradient(135deg, #141e30, #243b55);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  text-align: center;
+}
+
+.container {
+  width: 340px;
+}
+
+h1 {
+  margin-bottom: 10px;
+  font-size: 2rem;
+}
+
+h2 {
+  margin-bottom: 20px;
+  font-weight: 400;
+  opacity: 0.9;
+}
+
+.game-board {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+  margin: 25px 0;
+}
+
+.btn {
+  height: 140px;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: transform 0.1s, opacity 0.1s;
+}
+
+.btn:active {
+  transform: scale(0.95);
+}
+
+.green {
+  background: #00c853;
+}
+.red {
+  background: #d50000;
+}
+.yellow {
+  background: #ffd600;
+}
+.blue {
+  background: #2962ff;
+}
+
+.flash {
+  opacity: 0.4;
+}
+
+.userFlash {
+  box-shadow: 0 0 25px white;
+}
+
+.game-over {
+  background: #b71c1c !important;
+}
+
+.start-btn {
+  padding: 12px 20px;
+  background: #ff9800;
+  border: none;
+  border-radius: 25px;
+  color: black;
+  font-size: 1rem;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.start-btn:hover {
+  background: #ffc107;
+}
+
+footer {
+  margin-top: 15px;
+  font-size: 0.8rem;
+  opacity: 0.7;
+}
